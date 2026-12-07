@@ -9,6 +9,7 @@ This repo is the source of truth. Change a skill here first, then re-save it in 
 | Path | What it is | Status |
 | --- | --- | --- |
 | `context/` | Context Manager: skills and project instructions that set up and maintain a client's context folder | Built, not yet run against a client |
+| `production/` | Production skills the success manager runs: lifecycle suggestions, calendar, brief and copy, Figma design and QA, Klaviyo build and QA. See `production/README.md` | First version, not yet run against a client |
 | `design-system/` | Email design system setup (file 2 and the image sections of file 3) | Not started |
 | `strategy/` | Strategy playbook and the bot brain files | Not started |
 | `docs/` | Mirrors of the operator read mes. The live copies are Google Docs | |
